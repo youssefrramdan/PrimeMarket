@@ -1,0 +1,79 @@
+<div class="login-container">
+  <div class="login-box">
+    <div class="login-header">
+      <h1>Welcome Back</h1>
+      <p>Sign in to your account</p>
+    </div>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
+      <div class="form-group">
+        <label for="email" class="form-label">Email Address</label>
+        <div class="input-group" [class.is-invalid]="email?.invalid && email?.touched">
+          <i class="ti ti-mail"></i>
+          <input
+            id="email"
+            type="email"
+            formControlName="email"
+            placeholder="Enter your email"
+            class="form-input"
+          />
+        </div>
+        @if (email?.invalid && email?.touched) {
+          <div class="error-message">
+            @if (email?.hasError('required')) {
+              <span>Email is required</span>
+            }
+            @if (email?.hasError('email')) {
+              <span>Please enter a valid email</span>
+            }
+          </div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="password" class="form-label">Password</label>
+        <div class="input-group" [class.is-invalid]="password?.invalid && password?.touched">
+          <i class="ti ti-lock"></i>
+          <input
+            id="password"
+            type="password"
+            formControlName="password"
+            placeholder="Enter your password"
+            class="form-input"
+          />
+        </div>
+        @if (password?.invalid && password?.touched) {
+          <div class="error-message">
+            @if (password?.hasError('required')) {
+              <span>Password is required</span>
+            }
+            @if (password?.hasError('minlength')) {
+              <span>Password must be at least 6 characters</span>
+            }
+          </div>
+        }
+      </div>
+      <div id="buttonDiv"></div>
+      <br>
+      <div class="form-options">
+        <label class="remember-me">
+          <input type="checkbox" formControlName="rememberMe" />
+          <span>Remember me</span>
+        </label>
+        <a routerLink="/auth/forget-password" class="forgot-password">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="login-button" [disabled]="isLoading">
+        @if (isLoading) {
+          <i class="ti ti-loader"></i>
+        } @else {
+          <span>Sign In</span>
+        }
+      </button>
+    </form>
+
+    <div class="signup-link">
+      <p>Don't have an account? <a routerLink="/auth/signup">Sign up here</a></p>
+    </div>
+  </div>
+</div>
