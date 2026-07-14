@@ -38,22 +38,22 @@
 }
 
 .action-card:hover {
-  border-color: #e74c3c;
-  color: #e74c3c;
+  border-color: #0d9488;
+  color: #0d9488;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.12);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.12);
 }
 
 .action-card--primary {
-  background: #e74c3c;
+  background: #0d9488;
   color: #fff;
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .action-card--primary:hover {
-  background: #c0392b;
+  background: #0f766e;
   color: #fff;
-  border-color: #c0392b;
+  border-color: #0f766e;
 }
 
 .recent-products {
@@ -65,7 +65,7 @@
 
 .view-all-link {
   font-size: 13px;
-  color: #e74c3c;
+  color: #0d9488;
   text-decoration: none;
   font-weight: 500;
 }
@@ -148,7 +148,7 @@
 .product-preview-price {
   font-size: 14px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .stock-badge {

@@ -10,7 +10,7 @@ import { NotificationService } from './shared/Services/notification-service';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('PrimeMarket');
+  protected readonly title = signal('Cartora');
 
   private authService = inject(AuthService);
   private notificationService = inject(NotificationService);

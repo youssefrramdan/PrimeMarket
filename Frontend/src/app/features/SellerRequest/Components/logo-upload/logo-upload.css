@@ -25,14 +25,14 @@
 }
 
 .upload-area:hover {
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .upload-area.has-preview {
   padding: 16px;
   cursor: default;
   border-style: solid;
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .upload-label {
@@ -45,7 +45,7 @@
 
 .upload-label i {
   font-size: 40px;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .upload-label span {
@@ -80,7 +80,7 @@
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
   border: none;
   cursor: pointer;
@@ -93,7 +93,7 @@
 .error {
   display: block;
   font-size: 12px;
-  color: #e74c3c;
+  color: #0d9488;
   margin-top: 8px;
 }
 
@@ -117,11 +117,11 @@
 }
 
 .btn-next {
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
 }
 
-.btn-next:hover { background: #c0392b; }
+.btn-next:hover { background: #0f766e; }
 .btn-next:disabled { background: #ccc; cursor: not-allowed; }
 
 .btn-prev {

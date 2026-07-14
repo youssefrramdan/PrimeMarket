@@ -92,7 +92,7 @@ export class HeroComponent implements OnInit, OnDestroy {
       title: 'Our ', highlight: 'Best Sellers', titleAfter: ' — Loved by Customers',
       description: 'Handpicked top-rated products across all categories. Quality you can trust.',
       primaryBtn: 'Shop Best Sellers', secondaryBtn: 'All Products',
-      primaryRoute: '/',secondaryRoute:'/', colorClass: 'slide--red-bright',
+      primaryRoute: '/',secondaryRoute:'/', colorClass: 'slide--teal-bright',
       images: products.map(p => p.primaryImageUrl).filter(Boolean).slice(0, 4),
     };
   }
@@ -103,7 +103,7 @@ export class HeroComponent implements OnInit, OnDestroy {
       title: 'Fresh ', highlight: 'New Arrivals', titleAfter: ' Every Week',
       description: "Brand new items just added — be the first to grab them before they sell out.",
       primaryBtn: 'Shop New Arrivals', secondaryBtn: 'View All',
-      primaryRoute: '/brands',secondaryRoute:'/brands' ,colorClass: 'slide--red-deep',
+      primaryRoute: '/brands',secondaryRoute:'/brands' ,colorClass: 'slide--teal-deep',
       images: products.map(p => p.primaryImageUrl).filter(Boolean).slice(0, 4),
     };
   }
@@ -112,8 +112,8 @@ export class HeroComponent implements OnInit, OnDestroy {
     const verified = brands.filter(b => b.isVerified && b.isActive);
     return {
       badge: 'Trusted Sellers',
-      title: 'Shop from ', highlight: 'Top Brands', titleAfter: ' on PrimeMarket',
-      description: `${verified.length}+ verified brands — find your favourite or discover something new.`,
+      title: 'Discover ', highlight: 'verified brands', titleAfter: ' on Cartora',
+      description: `${verified.length}+ curated sellers — find favorites or explore something new.`,
       primaryBtn: 'Explore Brands', secondaryBtn: 'Become a Seller',
       primaryRoute: '/become-seller',secondaryRoute:'/become-seller', colorClass: 'slide--dark',
       images: verified.map(b => b.logoUrl).filter((u): u is string => !!u).slice(0, 4),
@@ -122,10 +122,10 @@ export class HeroComponent implements OnInit, OnDestroy {
 
   private fallbackSlide(): HeroSlide {
     return {
-      badge: 'Welcome', title: 'Discover ', highlight: 'Amazing Products', titleAfter: '',
-      description: 'Shop thousands of items across all categories on PrimeMarket.',
+      badge: 'Welcome', title: 'Shop ', highlight: 'with clarity', titleAfter: '',
+      description: 'Thousands of products across categories — search, save, and checkout on Cartora.',
       primaryBtn: 'Shop Now', secondaryBtn: 'Browse All',
-      primaryRoute: '/',secondaryRoute:'/', colorClass: 'slide--red-bright', images: [],
+      primaryRoute: '/',secondaryRoute:'/', colorClass: 'slide--teal-bright', images: [],
     };
   }
 }

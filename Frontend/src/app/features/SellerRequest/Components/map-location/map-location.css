@@ -21,8 +21,8 @@
   gap: 8px;
   padding: 10px 18px;
   background: #fff;
-  border: 1px solid #e74c3c;
-  color: #e74c3c;
+  border: 1px solid #0d9488;
+  color: #0d9488;
   border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
@@ -31,7 +31,7 @@
   transition: all 0.2s;
 }
 
-.btn-locate:hover { background: #fff5f5; }
+.btn-locate:hover { background: #f0fdfa; }
 .btn-locate:disabled { opacity: 0.5; cursor: not-allowed; }
 
 #seller-map {
@@ -60,7 +60,7 @@
 .error {
   display: block;
   font-size: 12px;
-  color: #e74c3c;
+  color: #0d9488;
   margin-top: 8px;
 }
 
@@ -68,7 +68,7 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  background: #fff5f5;
+  background: #f0fdfa;
   border: 1px solid #fdd;
   border-radius: 8px;
   padding: 12px 16px;
@@ -77,7 +77,7 @@
 }
 
 .location-info i {
-  color: #e74c3c;
+  color: #0d9488;
   font-size: 18px;
   margin-top: 2px;
 }
@@ -103,8 +103,8 @@
   transition: background 0.2s;
 }
 
-.btn-submit { background: #e74c3c; color: white; }
-.btn-submit:hover { background: #c0392b; }
+.btn-submit { background: #0d9488; color: white; }
+.btn-submit:hover { background: #0f766e; }
 .btn-submit:disabled { background: #ccc; cursor: not-allowed; }
 
 .btn-prev { background: #f5f5f5; color: #333; }

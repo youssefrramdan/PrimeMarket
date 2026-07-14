@@ -263,7 +263,7 @@
 
 .status-pill-btn.active {
   background: #ffffff;
-  color: #e74c3c; /* Primary Brand Orange-Red */
+  color: #0d9488; /* Primary Brand Orange-Red */
   box-shadow: 0 2px 4px rgba(0,0,0,0.06);
 }
 
@@ -1099,7 +1099,7 @@
 }
 
 .pagination-number-btn.active {
-  background: #e74c3c;
+  background: #0d9488;
   color: #ffffff;
-  box-shadow: 0 4px 6px -1px rgba(231, 76, 60, 0.3);
+  box-shadow: 0 4px 6px -1px rgba(13, 148, 136, 0.3);
 }

@@ -33,7 +33,7 @@
   color: #333;
 }
 
-.required { color: #e74c3c; }
+.required { color: #0d9488; }
 
 .form-group input,
 .form-group textarea {
@@ -48,12 +48,12 @@
 
 .form-group input:focus,
 .form-group textarea:focus {
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .error {
   font-size: 12px;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .step-actions {
@@ -76,12 +76,12 @@
 }
 
 .btn-next, .btn-submit {
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
 }
 
 .btn-next:hover, .btn-submit:hover {
-  background: #c0392b;
+  background: #0f766e;
 }
 
 .btn-next:disabled, .btn-submit:disabled {

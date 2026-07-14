@@ -59,7 +59,7 @@
 }
 
 .required {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .form-control {
@@ -72,25 +72,25 @@
 }
 
 .form-control:focus {
-  border-color: #e74c3c;
-  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
   outline: none;
 }
 
 .form-control.is-invalid {
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .invalid-feedback {
   font-size: 12px;
-  color: #e74c3c;
+  color: #0d9488;
   margin-top: 4px;
   display: block;
 }
 
 .error-text {
   font-size: 12px;
-  color: #e74c3c;
+  color: #0d9488;
   margin: 0;
 }
 
@@ -124,13 +124,13 @@ textarea.form-control {
 }
 
 .category-chip:hover {
-  border-color: #e74c3c;
-  color: #e74c3c;
+  border-color: #0d9488;
+  color: #0d9488;
 }
 
 .category-chip.selected {
-  background: #e74c3c;
-  border-color: #e74c3c;
+  background: #0d9488;
+  border-color: #0d9488;
   color: #fff;
 }
 
@@ -148,7 +148,7 @@ textarea.form-control {
 }
 
 .image-upload-zone:hover {
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .image-upload-zone.has-image {
@@ -256,7 +256,7 @@ textarea.form-control {
 }
 
 .remove-image-btn:hover {
-  background: #e74c3c;
+  background: #0d9488;
 }
 
 .existing-thumb {

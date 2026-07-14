@@ -62,7 +62,7 @@
 }
 
 .wishlist-btn:hover {
-  color: #e74c3c;
+  color: #0d9488;
   transform: scale(1.1);
 }
 
@@ -121,7 +121,7 @@
 .price {
   font-size: 17px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .details-btn {
@@ -140,5 +140,5 @@
 }
 
 .details-btn:hover {
-  background: #e74c3c;
+  background: #0d9488;
 }

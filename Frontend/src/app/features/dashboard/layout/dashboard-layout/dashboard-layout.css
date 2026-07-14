@@ -32,7 +32,7 @@
 .sidebar-brand {
   font-size: 16px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
   letter-spacing: 0.5px;
   white-space: nowrap;
 }
@@ -99,7 +99,7 @@
 
 .nav-item.active {
   color: #fff;
-  background: #e74c3c;
+  background: #0d9488;
 }
 
 .nav-item.active i {

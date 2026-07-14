@@ -29,13 +29,13 @@
 }
 
 .step.active .step-circle {
-  border-color: #e74c3c;
-  color: #e74c3c;
+  border-color: #0d9488;
+  color: #0d9488;
 }
 
 .step.completed .step-circle {
-  border-color: #e74c3c;
-  background: #e74c3c;
+  border-color: #0d9488;
+  background: #0d9488;
   color: white;
 }
 
@@ -47,7 +47,7 @@
 
 .step.active .step-label,
 .step.completed .step-label {
-  color: #e74c3c;
+  color: #0d9488;
   font-weight: 600;
 }
 
@@ -61,5 +61,5 @@
 }
 
 .step-line.completed {
-  background: #e74c3c;
+  background: #0d9488;
 }

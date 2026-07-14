@@ -23,12 +23,12 @@
 }
 
 .tab-btn:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .tab-btn.active {
-  color: #e74c3c;
-  border-bottom-color: #e74c3c;
+  color: #0d9488;
+  border-bottom-color: #0d9488;
 }
 
 .tab-content {
@@ -70,7 +70,7 @@
   height: 42px;
   border-radius: 50%;
   overflow: hidden;
-  background: #e74c3c;
+  background: #0d9488;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -144,12 +144,12 @@
 }
 
 .review-form textarea:focus {
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 .submit-review-btn {
   margin-top: 0.75rem;
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
   border: none;
   padding: 0.65rem 1.75rem;
@@ -160,7 +160,7 @@
 }
 
 .submit-review-btn:hover:not(:disabled) {
-  background: #c0392b;
+  background: #0f766e;
 }
 
 .submit-review-btn:disabled {

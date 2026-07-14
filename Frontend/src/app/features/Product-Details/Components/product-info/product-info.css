@@ -9,7 +9,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.6px;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .product-name {
@@ -64,14 +64,14 @@
 }
 
 .out-of-stock {
-  color: #e74c3c;
+  color: #0d9488;
   font-weight: 600;
 }
 
 .price {
   font-size: 28px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .actions {
@@ -111,7 +111,7 @@
 }
 
 .btn-cart {
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
   border: none;
   border-radius: 8px;
@@ -126,7 +126,7 @@
 }
 
 .btn-cart:hover {
-  background: #c0392b;
+  background: #0f766e;
 }
 
 .btn-cart:disabled {
@@ -146,8 +146,8 @@
 }
 
 .btn-wishlist:hover {
-  color: #e74c3c;
-  border-color: #e74c3c;
+  color: #0d9488;
+  border-color: #0d9488;
 }
 
 .meta-input {
@@ -166,7 +166,7 @@
   align-items: center;
   gap: 4px;
   padding: 4px 12px;
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
   border-radius: 6px;
   font-size: 13px;
@@ -176,7 +176,7 @@
 }
 
 .view-shop-btn:hover {
-  background: #c0392b;
+  background: #0f766e;
   color: white;
 }
 .meta-tag {

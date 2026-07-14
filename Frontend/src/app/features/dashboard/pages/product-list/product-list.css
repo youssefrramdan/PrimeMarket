@@ -121,7 +121,7 @@
 
 .price-cell {
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
   white-space: nowrap;
 }
 .brand-cell {
@@ -141,7 +141,7 @@
 }
 
 .stock-cell--out {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .rating-cell {
@@ -216,12 +216,12 @@
 }
 
 .action-btn--delete {
-  background: #fff5f5;
-  color: #e74c3c;
+  background: #f0fdfa;
+  color: #0d9488;
 }
 
 .action-btn--delete:hover:not(:disabled) {
-  background: #e74c3c;
+  background: #0d9488;
   color: #fff;
 }
 

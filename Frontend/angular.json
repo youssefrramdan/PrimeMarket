@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "PrimeMarket": {
+    "Cartora": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -77,10 +77,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "PrimeMarket:build:production"
+              "buildTarget": "Cartora:build:production"
             },
             "development": {
-              "buildTarget": "PrimeMarket:build:development"
+              "buildTarget": "Cartora:build:development"
             }
           },
           "defaultConfiguration": "development"

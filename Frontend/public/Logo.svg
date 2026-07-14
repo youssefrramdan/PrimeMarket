@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Cartora">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path fill="url(#mark)" d="M34 38h14l3.2 12H86c2.4 0 4.2 2.2 3.7 4.5l-5.2 24.2A8 8 0 0 1 76.7 85H49.4a8 8 0 0 1-7.8-6.3L34 38zm18.5 55.5a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15zm28 0a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15z"/>
+  <circle cx="98" cy="34" r="10" fill="#fbbf24"/>
+</svg>

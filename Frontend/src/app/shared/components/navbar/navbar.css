@@ -1,10 +1,11 @@
 header {
-  border-bottom: 1px solid #e0e0e0;
+  border-bottom: 1px solid var(--line, #d8ebe8);
   overflow: visible;
   position: relative;
   z-index: 100;
-  background-color: #fff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  background: rgba(247, 251, 250, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(11, 31, 42, 0.04);
 }
 
 .top-bar {
@@ -33,7 +34,7 @@ header {
 }
 
 .top-nav a:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .contact {
@@ -62,32 +63,35 @@ header {
 }
 
 .brand img {
-  width: 52px;
-  height: 52px;
+  width: 48px;
+  height: 48px;
   object-fit: contain;
-  border-radius: 50%;
+  border-radius: 14px;
 }
 
 .brand-name {
   display: block;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
-  color: #222;
+  color: var(--ink, #0b1f2a);
 }
 
 .brand-tagline {
   display: block;
   font-size: 11px;
-  color: #888;
+  color: var(--muted, #5b6b73);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .search-bar {
   display: flex;
   flex: 1;
   max-width: 520px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  border: 1px solid var(--line, #d8ebe8);
+  border-radius: 999px;
   overflow: hidden;
+  background: #fff;
 }
 
 .search-bar input {
@@ -130,7 +134,7 @@ header {
 
 .login-link:hover {
   background-color: #f0f0f0;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .auth-actions {
@@ -161,8 +165,8 @@ header {
 
 .user-button:hover,
 .user-button:focus {
-  border-color: #e74c3c;
-  color: #e74c3c;
+  border-color: #0d9488;
+  color: #0d9488;
   outline: none;
   background: none;
   box-shadow: none;
@@ -200,17 +204,17 @@ header {
 .custom-dropdown-menu .dropdown-item:hover,
 .custom-dropdown-menu .dropdown-item:focus {
   background-color: #f9f9f9;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .logout-item {
-  color: #d63031;
+  color: #0f766e;
 }
 
 .logout-item:hover,
 .logout-item:focus {
-  background-color: #ffe5e5;
-  color: #c0392b;
+  background-color: #ccfbf1;
+  color: #0f766e;
 }
 
 .action-icon {
@@ -224,7 +228,7 @@ header {
 }
 
 .action-icon:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .action-label {
@@ -232,16 +236,16 @@ header {
 }
 
 .search-bar button {
-  background: #e74c3c;   /* ← red accent */
+  background: linear-gradient(135deg, #0d9488, #0f766e);
   color: white;
   border: none;
-  padding: 10px 16px;
+  padding: 10px 18px;
   cursor: pointer;
   font-size: 16px;
 }
 
 .search-bar button:hover {
-  background: #c0392b;
+  background: #134e4a;
 }
 
 .actions {
@@ -259,13 +263,13 @@ header {
 }
 
 .actions a:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 .wishlist-badge {
   position: absolute;
   top: -8px;
   right: -10px;
-  background: #e53e3e;
+  background: #14b8a6;
   color: white;
   font-size: 11px;
   font-weight: 600;
@@ -281,10 +285,11 @@ header {
 .search-bar {
   display: flex;
   flex: 1;
-  max-width: 680px; /* was 520px */
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  max-width: 680px;
+  border: 1px solid var(--line, #d8ebe8);
+  border-radius: 999px;
   overflow: hidden;
+  background: #fff;
 }
 
 .input-wrapper {
@@ -357,7 +362,7 @@ header {
 }
 
 .sidebar-header i:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .sidebar-nav {
@@ -380,8 +385,8 @@ header {
 }
 
 .sidebar-nav a:hover {
-  background: #fff5f5;
-  color: #e74c3c;
+  background: #f0fdfa;
+  color: #0d9488;
 }
 
 .notif-bell-btn {
@@ -399,7 +404,7 @@ header {
 }
 
 .notif-bell-btn:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .notif-bell-btn .ti-bell {
@@ -417,7 +422,7 @@ header {
   transition: color 0.2s;
 }
 
-.search-toggle-btn:hover { color: #e74c3c; }
+.search-toggle-btn:hover { color: #0d9488; }
 
 .mobile-search-row {
   display: none;

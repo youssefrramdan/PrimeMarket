@@ -91,7 +91,7 @@
   gap: 6px;
   width: 100%;
   padding: 10px;
-  background: #e74c3c;
+  background: #0d9488;
   color: white;
   border-radius: 8px;
   text-decoration: none;
@@ -101,6 +101,6 @@
 }
 
 .view-btn:hover {
-  background: #c0392b;
+  background: #0f766e;
   color: white;
 }

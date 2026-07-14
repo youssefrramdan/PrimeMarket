@@ -1,1 +1,51 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+
+:root {
+  --brand: #0d9488;
+  --brand-dark: #0f766e;
+  --brand-deep: #134e4a;
+  --brand-soft: #ccfbf1;
+  --brand-mist: #f0fdfa;
+  --ink: #0b1f2a;
+  --muted: #5b6b73;
+  --surface: #f7fbfa;
+  --line: #d8ebe8;
+  --accent-gold: #f59e0b;
+  --font-sans: 'Outfit', system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(13, 148, 136, 0.12), transparent 60%),
+    radial-gradient(900px 400px at 100% 0%, rgba(245, 158, 11, 0.08), transparent 55%),
+    linear-gradient(180deg, #f7fbfa 0%, #eef6f4 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .brand-name, .footer-title, .hero__title {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}

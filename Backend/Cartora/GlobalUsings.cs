@@ -1,0 +1,11 @@
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Cartora.Entities;
+global using Cartora.Abstraction.Enums;
+global using Cartora.Abstraction.Const;
+global using Cartora.Abstraction;
+global using Cartora.Persistence;
+global using Mapster;
+global using Microsoft.Extensions.Options;
+global using FluentValidation;
+global using Cartora.Errors;

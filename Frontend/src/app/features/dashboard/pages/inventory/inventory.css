@@ -25,7 +25,7 @@
 }
 
 .inventory-card.expanded {
-  border-color: #e74c3c;
+  border-color: #0d9488;
 }
 
 /* Inactive product styles */
@@ -140,7 +140,7 @@
 .inv-price {
   font-size: 14px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
   white-space: nowrap;
 }
 
@@ -230,14 +230,14 @@
 }
 
 .adjust-input-row .form-control:focus {
-  border-color: #e74c3c;
-  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
   outline: none;
 }
 
 .error-text {
   font-size: 12px;
-  color: #e74c3c;
+  color: #0d9488;
   margin: 0;
 }
 

@@ -41,12 +41,12 @@
 }
 
 .btn-primary {
-  background-color: #e74c3c;
+  background-color: #0d9488;
   color: white;
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: #c0392b;
+  background-color: #0f766e;
 }
 
 .btn-secondary {
@@ -129,8 +129,8 @@
 
 .search-box input:focus {
   outline: none;
-  border-color: #e74c3c;
-  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
 }
 
 /* Stats */
@@ -191,7 +191,7 @@
   display: block;
   font-size: 24px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 /* Table Container */
@@ -281,7 +281,7 @@
   width: 40px;
   height: 40px;
   border: 4px solid #f0f0f0;
-  border-top-color: #e74c3c;
+  border-top-color: #0d9488;
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }
@@ -368,7 +368,7 @@
   height: 40px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #e74c3c;
+  border: 2px solid #0d9488;
 }
 
 .user-name {
@@ -588,8 +588,8 @@
 
 .form-control:focus {
   outline: none;
-  border-color: #e74c3c;
-  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
 }
 
 .form-control[multiple] {
@@ -603,7 +603,7 @@
 
 .error {
   display: block;
-  color: #e74c3c;
+  color: #0d9488;
   font-size: 12px;
   margin-top: 4px;
 }
@@ -620,7 +620,7 @@
   height: 120px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #e74c3c;
+  border: 3px solid #0d9488;
   flex-shrink: 0;
 }
 

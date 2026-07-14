@@ -45,14 +45,14 @@
 }
 
 .notif-header-actions .ti-x:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .mark-all-btn {
   background: none;
   border: none;
   font-size: 13px;
-  color: #e74c3c;
+  color: #0d9488;
   cursor: pointer;
   padding: 0;
 }
@@ -96,11 +96,11 @@
 }
 
 .notif-item:hover {
-  background: #fff5f5;
+  background: #f0fdfa;
 }
 
 .notif-item.unread {
-  background: #fef9f9;
+  background: #f0fdfa;
 }
 
 .notif-item.unread:hover {
@@ -117,7 +117,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #e74c3c;
+  background: #0d9488;
   opacity: 0;
 }
 
@@ -154,8 +154,8 @@
 
 .notif-type-badge {
   font-size: 11px;
-  background: #fff5f5;
-  color: #e74c3c;
+  background: #f0fdfa;
+  color: #0d9488;
   border: 1px solid #fcc;
   border-radius: 20px;
   padding: 2px 8px;
@@ -198,13 +198,13 @@
 }
 
 .notif-modal-header .ti-x:hover {
-  color: #e74c3c;
+  color: #0d9488;
 }
 
 .notif-modal-badge {
   font-size: 12px;
-  background: #fff5f5;
-  color: #e74c3c;
+  background: #f0fdfa;
+  color: #0d9488;
   border: 1px solid #fcc;
   border-radius: 20px;
   padding: 3px 12px;

@@ -25,9 +25,9 @@
   pointer-events: all;
 }
 
-.slide--red-bright { background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%); }
-.slide--red-deep   { background: linear-gradient(135deg, #7b241c 0%, #c0392b 100%); }
-.slide--dark       { background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%); }
+.slide--teal-bright { background: linear-gradient(125deg, #0f766e 0%, #14b8a6 55%, #0d9488 100%); }
+.slide--teal-deep   { background: linear-gradient(125deg, #115e59 0%, #0f766e 50%, #134e4a 100%); }
+.slide--dark       { background: linear-gradient(125deg, #0b1f2a 0%, #134e4a 100%); }
 
 /* ── Slide content ────────────────────────────────────── */
 .hero__content {
@@ -58,12 +58,11 @@
 }
 
 .hero__highlight {
-  color: #FFD54F;
+  color: #fbbf24;
 }
 
-/* on the dark slide the highlight pops better in red */
 .slide--dark .hero__highlight {
-  color: #e74c3c;
+  color: #5eead4;
 }
 
 .hero__desc {
@@ -235,19 +234,18 @@
 
 .btn--primary {
   background: #fff;
-  color: #c0392b;
+  color: #0f766e;
   border: none;
 }
 
 .btn--primary:hover { background: #f8f8f8; }
 
-/* dark slide primary btn uses brand red fill */
 .slide--dark .btn--primary {
-  background: #e74c3c;
-  color: #fff;
+  background: #14b8a6;
+  color: #0b1f2a;
 }
 
-.slide--dark .btn--primary:hover { background: #c0392b; }
+.slide--dark .btn--primary:hover { background: #5eead4; }
 
 .btn--secondary {
   background: transparent;
@@ -276,14 +274,14 @@
 }
 
 .promo-strip__item:last-child { border-right: none; }
-.promo-strip__item:hover      { background: #fef9f9; }
+.promo-strip__item:hover      { background: var(--brand-mist, #f0fdfa); }
 
 .promo-strip__icon {
   width: 40px;
   height: 40px;
-  border-radius: 10px;
-  background: #fdecea;
-  color: #e74c3c;
+  border-radius: 12px;
+  background: #ccfbf1;
+  color: #0f766e;
   display: flex;
   align-items: center;
   justify-content: center;
